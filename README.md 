@@ -1,0 +1,6 @@
+# Online Shopping Checkout System A multi-step e-commerce checkout 
+application built using Java Servlets and JSP. ## Features - Product 
+selection - Customer details - Payment selection - Order summary - UUID 
+order generation - Bootstrap UI - Form validation ## Tech Stack - Java - 
+Servlets - JSP - Maven - Apache Tomcat
+- Bootstrap 5
