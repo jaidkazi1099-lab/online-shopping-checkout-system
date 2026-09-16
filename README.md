@@ -27,7 +27,7 @@ Product Selection → Customer Details → Payment → Order Summary → Order C
 
 ## Screenshots
 
-*Add screenshots here.*
+*screenshots*
 
 ## Future Enhancements
 
