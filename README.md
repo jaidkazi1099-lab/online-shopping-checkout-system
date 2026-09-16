@@ -1,6 +1,6 @@
 # Online Shopping Checkout System
 
-A multi-step e-commerce checkout application built using Java Servlets and JSP.
+Multi-step e-commerce checkout system built using Java Servlets, JSP, Bootstrap and Maven.
 
 ## Features
 
